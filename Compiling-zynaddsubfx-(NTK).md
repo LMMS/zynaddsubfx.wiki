@@ -5,7 +5,9 @@ The following dependencies should be met before compiling LMMS:
 
  1. Grab the prepackaged dependencies
 ```sh
-sudo apt-get install build-essential pkg-config cmake libx11-dev libfontconfig1-dev libfxt-dev libcairo2-dev libjpeg-dev git 
+sudo apt-get install build-essential pkg-config \
+cmake libx11-dev libfontconfig1-dev libfxt-dev \
+libcairo2-dev libjpeg-dev git 
 ```
  1. NTK
 ```sh
