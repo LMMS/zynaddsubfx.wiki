@@ -1,5 +1,6 @@
 # Draft
 
+### Dependencies
 The following dependencies should be met before compiling LMMS:
  > **Ubuntu users**:  Warning, there are unresolved compilation issues with Ubuntu 12.04.  If you encounter issues please try on a newer Ubuntu version.
 
