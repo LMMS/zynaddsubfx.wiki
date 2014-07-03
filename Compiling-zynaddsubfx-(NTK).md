@@ -11,7 +11,7 @@ The following dependencies should be met before compiling LMMS:
     libfontconfig1-dev libfxt-dev libcairo2-dev libjpeg-dev git 
     ```
 
-1. NTK
+1. Compile NTK using `waf`
    
     ```sh
     cd
