@@ -4,7 +4,7 @@
 The following dependencies should be met before compiling LMMS:
  > **Ubuntu users**:  Warning, there are unresolved compilation issues with Ubuntu 12.04.  If you encounter issues please try on a newer Ubuntu version.
 
-1. Grab the prepackaged dependencies
+1. Grab the prepackaged build dependencies
 
     ```sh
     sudo apt-get install build-essential pkg-config cmake libx11-dev \
