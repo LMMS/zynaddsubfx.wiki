@@ -22,6 +22,12 @@ The following dependencies should be met before compiling LMMS:
     ./waf install --destdir=$HOME/ntk
     ```
 
+1. Add NTK to the `$PATH` (fixme)
+
+    ```sh
+    $PATH=${PATH}:$HOME/ntk/usr/local/bin
+    ```
+
 (todo)
 
 ## Building on Linux
