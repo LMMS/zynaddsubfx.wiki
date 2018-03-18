@@ -7,7 +7,7 @@ git remote add downstream https://github.com/lmms/zynaddsubfx
 git fetch downstream
 git checkout -b lmmsmaster downstream/master
 git cherry-pick 417d49b # <-- hash of commit from upstream that's needed
-# if conflict
+#### if conflict, do the following:
 # git diff --name-only --diff-filter=U
 # make adjustments to offending files
 # git cherry-pick --continue
