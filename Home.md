@@ -10,6 +10,7 @@ git cherry-pick 417d49b # <-- hash of commit from upstream that's needed
 #### if conflict, do the following:
 # git diff --name-only --diff-filter=U
 #### make adjustments to offending files
+# git add add src/Synth/OscilGen.cpp # <-- offending file name(s)
 # git cherry-pick --continue
 git push downstream lmmsmaster:master
 ```
